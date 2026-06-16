@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    AkStackPro
+ * @copyright Copyright (c) 2026 AkStackPro (http://akstackpro.com/)
+ * @package   AkStackPro_SportSouth
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="AkStackPro_SportSouth::menu"
+             title="Sports South Integration"
+             translate="title"
+             module="AkStackPro_SportSouth"
+             sortOrder="20"
+             parent="AkStackPro_Core::menu"
+             resource="AkStackPro_SportSouth::menu"/>
+        <add id="AkStackPro_SportSouth::configuration"
+             title="Settings"
+             translate="title"
+             module="AkStackPro_SportSouth"
+             sortOrder="10"
+             parent="AkStackPro_SportSouth::menu"
+             action="adminhtml/system_config/edit/section/sports_south"
+             resource="AkStackPro_SportSouth::configuration"/>
+    </menu>
+</config>

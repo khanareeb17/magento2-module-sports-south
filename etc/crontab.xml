@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    AkStackPro
+ * @copyright Copyright (c) 2026 AkStackPro (http://akstackpro.com/)
+ * @package   AkStackPro_SportSouth
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Cron:etc/crontab.xsd">
+    <group id="sports_south_inventory_sync">
+        <job name="asp_sports_south_nightly_sync" instance="AkStackPro\SportSouth\Cron\InventorySyncNightly" method="execute">
+            <config_path>sports_south/sports_south_config/sports_south_cron_nightly</config_path>
+        </job>
+        <job name="asp_sports_south_hourly_sync" instance="AkStackPro\SportSouth\Cron\InventoryHourlyDelta"
+             method="execute">
+            <config_path>sports_south/sports_south_config/sports_south_hourly_delta</config_path>
+        </job>
+    </group>
+</config>

@@ -1,0 +1,30 @@
+{
+    "name": "akstackpro/module-sport-south",
+    "description": "AkStackPro Sports South web services inventory integration for Magento 2",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": [
+        "proprietary"
+    ],
+    "authors": [
+        {
+            "name": "AkStackPro",
+            "homepage": "https://akstackpro.com/"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "akstackpro/module-core": "^1.0",
+        "akstackpro/module-import-inventory": "^1.0",
+        "magento/framework": "*",
+        "magento/module-catalog": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "AkStackPro\\SportSouth\\": ""
+        }
+    }
+}

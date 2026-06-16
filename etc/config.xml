@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * @author    AkStackPro
+ * @copyright Copyright (c) 2026 AkStackPro (http://akstackpro.com/)
+ * @package   AkStackPro_SportSouth
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+  <default>
+  <sports_south>
+   <sports_south_config>
+            <enabled>0</enabled>
+            <sports_south_inventory_endpoint><![CDATA[http://webservices.theshootingwarehouse.com/smart/inventory.asmx]]></sports_south_inventory_endpoint>
+            <sports_south_username>99994</sports_south_username>
+            <sports_south_customer_no>99994</sports_south_customer_no>
+            <sports_south_source>*</sports_south_source>
+            <sports_south_batch_size>100</sports_south_batch_size>
+            <sports_south_cron_nightly>0 0 * * *</sports_south_cron_nightly>
+            <sports_south_hourly_delta>0 * * * *</sports_south_hourly_delta>
+            <debug>0</debug>
+    </sports_south_config>
+    </sports_south>
+  </default>
+</config>
